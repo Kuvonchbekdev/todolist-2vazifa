@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="conteiner">
+      <div class="form-cont">
+        <form id="todoFORM">
+          <div>
+            <input type="text" placeholder="REJALAR" id="taskInput" />
+
+            <button type="submit" id="submitbutton">Qo'shish</button>
+          </div>
+          <ul id="TaskList"></ul>
+        </form>
+      </div>
+
+      <script>
+        let form = document.getElementById("todoFORM");
+        let taskInput = document.getElementById("taskInput");
+        let TaskList = document.getElementById("TaskList");
+
+        form.addEventListener("submit", (event) => {
+          event.preventDefault();
+
+          let tasktekst = taskInput.value.trim();
+          if (tasktekst === "") return;
+
+          let li = document.createElement("li");
+          li.textContent = tasktekst;
+          let deletebtn = document.createElement("button");
+          deletebtn.textContent = "o'chir";
+          deletebtn.addEventListener("click", () => {
+            li.remove();
+          });
+
+          TaskList.appendChild(li);
+          li.appendChild(deletebtn);
+          taskInput.value = "";
+        });
+      </script>
+    </div>
+  </body>
+</html>

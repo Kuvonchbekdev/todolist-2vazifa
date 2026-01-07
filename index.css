@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+}
+
+.conteiner {
+  height: 870px;
+  background-color: #384338;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-cont {
+  background: #ffffff;
+  padding: 20px;
+  width: 550px;
+
+  border-radius: 10px;
+}
+
+#todoFORM {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#todoFORM div {
+  display: flex;
+  justify-content: space-around;
+
+  padding: 20px;
+  gap: 30px;
+}
+
+#taskInput {
+  background: #ffffff;
+  width: 400px;
+  border-radius: 10px;
+  border-color: rgb(14, 14, 31);
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+#submitbutton {
+  width: 70px;
+  padding: 10px 15px;
+  background: #0b5ed7;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+li {
+  background: #e9f2f3;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+  width: 500px;
+  border-radius: 10px;
+  padding: 5, 10;
+}
+
+button {
+  background: rgb(50, 108, 58);
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 50px;
+  height: 50px;
+}
+
+#TaskList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
